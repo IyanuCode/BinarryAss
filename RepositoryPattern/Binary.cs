@@ -42,7 +42,8 @@ namespace BinarryAss.RepositoryPattern
         public string InsertBinaryImgToDB()
         {
             string? tableName;
-            string file = "imgOne.avif";
+            string file = "aaa.jpg";
+            //string file = "imgOne.avif";
             byte[] fileBytes = File.ReadAllBytes(file);
             string fileName = Path.GetFileName(file);
             string fileString = Convert.ToBase64String(fileBytes); //this is for the string file that emphasis was laid on
@@ -165,7 +166,7 @@ namespace BinarryAss.RepositoryPattern
                     {
                         File.WriteAllBytes(fileName, ms.ToArray());
                     }
-                    Console.WriteLine($"ID: {id}, FileName: {fileName}, FileString: {fileString} were retrieved successfully from the database.");
+                    Console.WriteLine($"ID: {id}, FileName: {fileName} were retrieved successfully from the database.");
                     conn.Close();
 
                     return $"ID: {id}, with FileName: {fileName}, were retrieved successfully from the database.";
@@ -238,10 +239,6 @@ namespace BinarryAss.RepositoryPattern
            
         }
 
-        /* --------------------------------------------------GetAll-----------------------------------------------------*/
-      
-
-        /* --------------------------------------------------UpdateBinaryImgById-----------------------------------------------------*/
-
+    
     }
 }

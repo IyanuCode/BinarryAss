@@ -1,4 +1,5 @@
 using System;
+using BinarryAss.EntityFramwork.Repository;
 using BinarryAss.RepositoryPattern;
 
 
@@ -8,6 +9,7 @@ namespace BinarryAss
     {
         public static void Main(string[] args)
         {
+            //REPOSITORY PATTERN
             BinaryClass binaryClass = new BinaryClass(new Binary());
             //binaryClass.SetUpTable();
 
@@ -15,8 +17,20 @@ namespace BinarryAss
 
             //binaryClass.SetUpGetImageById();
 
-            binaryClass.SetUpDeleteImageById();
+            //binaryClass.SetUpDeleteImageById();
 
+
+
+
+
+
+            //ENTITY FRAMEWORK
+            var familyClass = new FamilyClass(new FamilyCrud());
+            //familyClass.SetUpAddFamily();
+            //familyClass.SetUpDeleteFamilyById();
+            //familyClass.SetUpUpdateFamily();
+            //familyClass.SetUpGetFamilyById();
+            familyClass.SetUpGetAllFamilies();
 
         }
     }
